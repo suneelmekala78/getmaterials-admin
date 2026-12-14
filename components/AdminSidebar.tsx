@@ -28,6 +28,7 @@ import {
   HiOutlineBriefcase,
   HiOutlineCode,
   HiOutlineFlag,
+  HiOutlinePhotograph,
 } from "react-icons/hi";
 
 const links = [
@@ -43,6 +44,7 @@ const links = [
   { name: "Problems", href: "/problems", icon: HiOutlineCode },
   { name: "Contests", href: "/contests", icon: HiOutlineFlag },
   { name: "Polls", href: "/polls", icon: HiOutlineSpeakerphone },
+  { name: "Ads", href: "/ads", icon: HiOutlinePhotograph },
   { name: "Articles", href: "/articles", icon: HiOutlineDocumentText },
   { name: "Community", href: "/community", icon: HiOutlineChatAlt2 },
   { name: "Jobs", href: "/jobs", icon: HiOutlineBriefcase },
